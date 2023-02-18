@@ -13,7 +13,7 @@ repositories {
     }
 }
 ```
-
+Use <https://www.curseforge.com/minecraft/mc-mods/just-a-wrench/files> to find the fileid for your version.
 ```
 dependencies {
     implementation "curse.maven:justawrench-827709:<fileid>"
