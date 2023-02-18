@@ -21,6 +21,6 @@ dependencies {
 ```
 
 ### API
-The mod has a very simple API, just use the `WrenchFunctions#register` function to register your block's class and the function to determine the block state that should be placed. The next step is to add your block/tag to the "justawrench:wrenchables" block tag, located at `data/justawrench/tags/blocks/wrenchables`.
+The mod has a very simple API, just use the `WrenchFunctions#register` method to register your block's class and the function to determine the block state that should be placed. The next step is to add your block/tag to the "justawrench:wrenchables" block tag, located at `data/justawrench/tags/blocks/wrenchables`.
 
 And you're done! Feel free to let me know if you've added compat and I'll add it to the curseforge page. Thanks for reading!
